@@ -192,10 +192,10 @@ footer {
 .nav-links {
     display: flex;
     flex-direction: row;
+    gap: 15px;
 
     li {
         list-style-type: none;
-        margin-right: 15px;
     }
 }
 

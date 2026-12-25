@@ -8,14 +8,14 @@ title: Home
 
 <img src="/assets/images/pic.jpg" class="profile-pic u-photo" alt="A photo of me and my wife" />
 
-{{ site.description | escape }}
+<p class="p-note">{{ site.description | escape }}</p>
 
 ## Contacts
 You can also contact me on the following platforms:
 - <a href="mailto:{{ site.email }}" rel="me" class="u-email">{{ site.email }}</a>
-- <a href="https://github.com/{{ site.github_username }}" rel="me">{{ site.github_username }} on GitHub</a>
-- <a href="https://bsky.app/profile/lucabtz.com" rel="me atproto">@lucabtz.com on BlueSky</a>
-- <a href="https://mathstodon.xyz/@lucabtz" rel="me">@lucabtz@mathstodon.xyz on Mastodon</a>
+- <a href="https://github.com/{{ site.github_username }}" rel="me" class="u-url">{{ site.github_username }} on GitHub</a>
+- <a href="https://bsky.app/profile/lucabtz.com" rel="me atproto" class="u-url">@lucabtz.com on BlueSky</a>
+- <a href="https://mathstodon.xyz/@lucabtz" rel="me" class="u-url">@lucabtz@mathstodon.xyz on Mastodon</a>
 - lucabtz on Discord
 - [Luca Bertozzi on LinkedIn](https://www.linkedin.com/in/luca-bertozzi-47858a180/)
 

@@ -3,7 +3,6 @@ layout: page
 title: Resume
 ---
 
-## Summary
 I am a Mathematics university student with a MSc in Theoretical Physics and industry experience in C++ programming.
 
 ## Timeline

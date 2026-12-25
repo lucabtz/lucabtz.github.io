@@ -34,4 +34,4 @@ May 2025 - Sep 2026: **C++ Developer**
 - Tagalog (konti lang)
 
 ## Contacts
-are on the [home page](/).
+are on the [about page](/).

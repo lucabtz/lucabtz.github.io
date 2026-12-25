@@ -12,9 +12,10 @@ title: Home
 
 ## Contacts
 You can also contact me on the following platforms:
-- [{{ site.email }}](mailto:{{ site.email }})
-- [{{ site.github_username }} on GitHub](https://github.com/{{ site.github_username }})
-- [@lucabtz.com on BlueSky](https://bsky.app/profile/lucabtz.com)
+- <a href="mailto:{{ site.email }}" rel="me">{{ site.email }}</a>
+- <a href="https://github.com/{{ site.github_username }}" rel="me">{{ site.github_username }} on GitHub</a>
+- <a href="https://bsky.app/profile/lucabtz.com" rel="me atproto">@lucabtz.com on BlueSky</a>
+- <a href="https://mathstodon.xyz/@lucabtz" rel="me">@lucabtz@mathstodon.xyz on Mastodon</a>
 - lucabtz on Discord
 - [Luca Bertozzi on LinkedIn](https://www.linkedin.com/in/luca-bertozzi-47858a180/)
 

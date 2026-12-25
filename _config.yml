@@ -38,6 +38,7 @@ defaults:
       permalink: /blog/:title
       layout: post
       author: Luca Bertozzi
+      author_hcard_url: https://lucabtz.com/
       is_post: true
 
 # Build settings

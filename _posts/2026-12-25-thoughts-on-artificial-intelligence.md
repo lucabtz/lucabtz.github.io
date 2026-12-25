@@ -1,6 +1,6 @@
 ---
 title: Thoughts on Artificial Intelligence
-description: Some thoughts on the effects of AI on Mathematics and a call for contributions even from the skeptical people
+description: Some thoughts on the effects of AI on Mathematics and a call for help
 tags: thoughts ai
 ---
 I have been thinking about artificial intelligence quite a bit in both awe and fear because it is disrupting basically

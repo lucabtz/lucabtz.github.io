@@ -12,6 +12,7 @@ title: Home
 
 ## Contacts
 You can also contact me on the following platforms:
+- <a href="https://lucabtz.com" class="u-url u-uid">https://lucabtz.com on the web</a>
 - <a href="mailto:{{ site.email }}" rel="me" class="u-email">{{ site.email }}</a>
 - <a href="https://github.com/{{ site.github_username }}" rel="me" class="u-url">{{ site.github_username }} on GitHub</a>
 - <a href="https://bsky.app/profile/lucabtz.com" rel="me atproto" class="u-url">@lucabtz.com on BlueSky</a>

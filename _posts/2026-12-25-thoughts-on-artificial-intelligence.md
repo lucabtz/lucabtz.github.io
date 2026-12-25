@@ -25,8 +25,8 @@ of inference rules. It is actually surprising to me that we need something so co
 proofs: I wouldn't be surprised if finding proofs will get even cheaper and simpler in the future.
 
 However, while finding proofs has been the most relevant thing in Mathematics until know, I think (hope) that there will be other
-things, which maybe at the moment we can't imagine, that will remain hard and where humans will be involved. Before computers where
-a thing, doing numerical calculations was a hard problem. Before symbolic calculators like Mathematica where a thing solving integrals
+things, which maybe at the moment we can't imagine, that will remain hard and where humans will be involved. Before computers were
+a thing, doing numerical calculations was a hard problem. Before symbolic calculators like Mathematica were a thing solving integrals
 was a hard problem. It's very sad to hear part of the CPIE claim "it's the end of the age of heroes and the beginning of industrial
 Mathematics" just when I was getting started. Maybe it is unfair, too. Gauss, Euler and the other Mathematics' legends didn't have
 the tools we have now and did thousand calculations by hand. From their point of view using a computer might be the "end of the age

@@ -141,7 +141,7 @@ footer {
     text-align: center;
 }
 
-.u-photo {
+.profile-pic {
     width: 250px;
     height: 250px;
     border-radius: 50%;
@@ -151,6 +151,13 @@ footer {
     @include small-screen {
         display: none;
     }
+}
+
+.author-pic {
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    vertical-align: middle;
 }
 
 nav>ul {

@@ -37,6 +37,7 @@ defaults:
       layout: post
       author: Luca Bertozzi
       author_url: https://lucabtz.com/
+      author_image: https://lucabtz.com/assets/images/pic.jpg
       is_post: true
 
 # Build settings

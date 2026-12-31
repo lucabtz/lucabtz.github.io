@@ -21,13 +21,11 @@ layout: default
             </time>
         </div>
         <div class="post-bar">
-            <div class="post-tags text-light">
-                <div>Tags: </div>
-                <ul>
-                    {% for tag in page.tags %}
-                    <li><a href="/tags#{{ tag | escape }}" class="p-category" rel="tag">{{ tag | escape }}</a></li>
-                    {% endfor %}
-                </ul>
+            <div class="text-light">
+                Tags: 
+                {% for tag in page.tags %}
+                <a href="/tags#{{ tag | escape }}" class="p-category" rel="tag">{{ tag | escape }}</a>
+                {% endfor %}
             </div>
             {% include post_share.html %}
         </div>

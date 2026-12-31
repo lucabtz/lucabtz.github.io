@@ -26,6 +26,12 @@ a:visited {
     color: $link-color;
 }
 
+a[rel~="tag"] {
+    &::before {
+        content: '#';
+    }
+}
+
 .container {
     display: flex;
     flex-direction: column;
@@ -160,25 +166,6 @@ nav>ul {
     margin-top: 5px;
     padding-bottom: 5px;
     border-bottom: 1px solid $text-color;
-}
-
-.post-tags {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-
-    ul {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        margin: 0;
-
-        li {
-            list-style-type: none;
-            margin-left: 10px;
-        }
-    }
 }
 
 .post-bar {

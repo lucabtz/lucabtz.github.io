@@ -21,9 +21,8 @@
 title: Luca Bertozzi
 email: "lucabertozzi.pub@gmail.com"
 description: >- # this means to ignore newlines until "baseurl:"
-  I am a geek interested who got interested computers since I was fairly young. 
-  That got me first into Electronics and then into Physics. 
-  I have always been interested in Mathematics: I enjoy Geometry and Logic.
+  I study Mathematics at University of Bologna, have an MSc in Theoretical Physics and was a C++ programmer. I love Haskell programming.
+  My main interests in Mathematics are Geometry and Logic.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://lucabtz.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: "@lucabtz_"

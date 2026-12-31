@@ -1,0 +1,15 @@
+$small-screen-breakpoint: 750px;
+$main-padding: 10px;
+$paragraph-spacing: 10px;
+$header-top-spacing: 25px;
+
+@mixin small-screen {
+    @media (max-width: $small-screen-breakpoint) {
+        @content
+    }
+}
+
+@mixin max-size {
+    width: 100%;
+    max-width: 750px;
+}

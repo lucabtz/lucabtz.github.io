@@ -1,3 +1,27 @@
+@use 'lib' as *;
+
+.post-share {
+    ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        margin: 0;
+        gap: 10px;
+
+        @include small-screen() {
+            margin-top: 10px;
+        }
+
+        li {
+            list-style-type: none;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+    }
+}
+
 a.share {
     border-radius: 0.2em;
     height: 21px;

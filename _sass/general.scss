@@ -1,77 +1,7 @@
-@use 'themes/light.scss';
-@use 'themes/dark.scss';
 @use 'code';
-@use 'share';
-
-$switcher-text-light: "💡On";
-$switcher-text-dark: "💡Off";
-$small-screen-breakpoint: 750px;
-$main-padding: 10px;
-$paragraph-spacing: 10px;
-$header-top-spacing: 25px;
-
-$bg-color: light-dark(light.$bg-color, dark.$bg-color);
-$text-color: light-dark(light.$text-color, dark.$text-color);
-$light-text-color: light-dark(light.$light-text-color, dark.$light-text-color);
-$link-color: light-dark(light.$link-color, dark.$link-color);
-$code-bg-color: light-dark(light.$code-bg-color, dark.$code-bg-color);
-$code-border-color: light-dark(light.$code-border-color, dark.$code-border-color);
-$scroller-color: light-dark(light.$scroller-color, dark.$scroller-color);
-$scrollbar-color: light-dark(light.$scrollbar-color, dark.$scrollbar-color);
-
-:root {
-    color-scheme: light;
-}
-
-:root:has(#switcher:checked) {
-    color-scheme: dark;
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        color-scheme: dark;
-    }
-    
-    :root:has(#switcher:checked) {
-        color-scheme: light;
-    }
-}
-
-#switcher {
-    display: none;
-
-    & ~ label::before {
-        content: $switcher-text-dark;
-        color: $link-color;
-        text-decoration: underline;
-    }
-    
-    &:checked ~ label::before {
-        content: $switcher-text-light;
-    }
-
-    @media (prefers-color-scheme: dark) {
-        
-        & ~ label::before {
-            content: $switcher-text-light;
-        }
-        
-        &:checked ~ label::before {
-            content: $switcher-text-dark;
-        }
-    }
-}
-
-@mixin small-screen {
-    @media (max-width: $small-screen-breakpoint) {
-        @content
-    }
-}
-
-@mixin max-size {
-    width: 100%;
-    max-width: 750px;
-}
+@use 'post_share';
+@use 'theme' as *;
+@use 'lib' as *;
 
 * {
     box-sizing: border-box;
@@ -91,10 +21,6 @@ body {
     line-height: 25px;
 }
 
-code {
-    font-family: "IBM Plex Mono", monospace;
-}
-
 a,
 a:visited {
     color: $link-color;
@@ -106,90 +32,121 @@ a:visited {
     align-items: center;
 }
 
-.title-bar {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    text-align: left;
-    margin-top: 10px;
+.text-light {
+    color: $light-text-color
 }
 
-main {
-    padding: $main-padding;
-    padding-top: 0px;
-    text-align: justify;
-    @include max-size();
-
-    p {
-        margin-bottom: 10px;
-    }
-
-    ul {
-        margin-left: 30px;
-    }
-
-    h1 {
-        font-size: 24px;
-        margin-bottom: 10px;
-        margin-top: 15px;
-    }
-
-    h2 {
-        font-size: 21px;
-        margin-bottom: 10px;
-        margin-top: 15px;
-    }
-}
-
-@include small-screen {
-    main {
-        text-align: left;
-    }
-}
-
-footer {
-    font-size: 14px;
-    padding: 15px;
-    text-align: center;
-}
-
-.profile-pic {
-    width: 250px;
-    height: 250px;
-    border-radius: 50%;
-    margin-left: 30px;
-    float: right;
-    
-    @include small-screen {
-        display: none;
-    }
-}
-
-.headbar {
+.container>header {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    padding: $main-padding;
-    padding-bottom: 0px;
-    margin-top: 30px;
+    padding-left: $main-padding;
+    padding-right: $main-padding;
+    margin-top: 40px;
+    margin-bottom: 10px;
     @include max-size();
-    
+
     @include small-screen {
         flex-direction: column;
-    
+        margin-top: 15px;
+
         nav {
             margin-top: 10px;
         }
     }
 }
 
-.sitename {
-    font-size: 24px;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-weight: bold;
 }
 
-.nav-links {
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 21px;
+}
+
+main {
+    padding-left: $main-padding;
+    padding-right: $main-padding;
+    text-align: justify;
+
+    @include small-screen {
+        text-align: left;
+    }
+
+    @include max-size();
+
+    p {
+        margin-top: 5px;
+        margin-bottom: 5px;
+
+        a[target='_blank'] {
+            &:after {
+                content: "↗";
+            }
+        }
+    }
+
+    ul {
+        margin-left: 30px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+}
+
+article>header {
+    margin-bottom: 15px;
+}
+
+code {
+    font-family: "IBM Plex Mono", monospace;
+}
+
+footer {
+    font-size: 14px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+.u-photo {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin-left: 30px;
+    float: right;
+
+    @include small-screen {
+        display: none;
+    }
+}
+
+nav>ul {
     display: flex;
     flex-direction: row;
     gap: 15px;
@@ -199,41 +156,16 @@ footer {
     }
 }
 
-.feed-button {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-}
-
-.rss-icon {
-    width: 24px;
-    height: 24px;
-    margin-right: 5px;
-}
-
-.post-card {
-    list-style-type: none;
+.post-list-entry {
     margin-top: 5px;
     padding-bottom: 5px;
     border-bottom: 1px solid $text-color;
-
-    .post-description {
-        margin-top: 5px;
-    }
-}
-
-.card-list {
-    margin-left: 0px;
 }
 
 .post-tags {
     display: flex;
     flex-direction: row;
     align-items: center;
-
-    div {
-        color: $light-text-color;
-    }
 
     ul {
         display: flex;
@@ -249,21 +181,6 @@ footer {
     }
 }
 
-.post-title {
-    font-size: 29px;
-    text-align: left;
-    line-height: 30px;
-}
-
-.post-author {
-    margin-top: 5px;
-    color: $light-text-color;
-}
-
-.post-date {
-    color: $light-text-color;
-}
-
 .post-bar {
     display: flex;
     flex-direction: row;
@@ -275,29 +192,6 @@ footer {
         align-items: start;
     }
 }
-
-.post-share {
-    ul {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: wrap;
-        align-items: center;
-        margin: 0;
-        gap: 10px;
-
-        @include small-screen() {
-            margin-top: 10px;
-        }
-
-        li {
-            list-style-type: none;
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-        }
-    }
-}
-
 
 code.highlighter-rouge {
     background-color: $code-bg-color;
@@ -311,43 +205,7 @@ pre.highlight {
     padding: 10px;
 }
 
-article {
-    header {
-        margin-bottom: 25px;
-    }
-
-    p {
-        margin-top: $paragraph-spacing;
-        margin-bottom: $paragraph-spacing;
-
-        a[target='_blank'] {
-            &:after {
-                content: "↗";
-            }
-        }
-    }
-
-    ul {
-        margin-left: 30px;
-        margin-top: $paragraph-spacing;
-        margin-bottom: $paragraph-spacing;
-    }
-
-    h2 {
-        font-size: 24px;
-        margin-top: $header-top-spacing;
-        margin-bottom: $paragraph-spacing;
-    }
-
-    h3 {
-        font-size: 21px;
-        margin-top: $header-top-spacing;
-        margin-bottom: $paragraph-spacing;
-    }
-}
-
 .post-nav {
-    margin-top: 30px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;

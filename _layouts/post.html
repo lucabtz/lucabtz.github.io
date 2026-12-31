@@ -5,8 +5,8 @@ layout: default
 <article class="h-entry">
     <header>
         <a class="u-url" href="{{ page.url | absolute_url }}" hidden></a>
-        <h1 class="post-title p-name">{{ page.title | escape }}</h1>
-        <div class="post-author">
+        <h1 class="p-name">{{ page.title | escape }}</h1>
+        <div class="text-light">
             Author: 
             {% if page.author_url %}
             <a href="{{ page.author_url}}" rel="author" class="p-author h-card">{{ page.author | escape }}</a>
@@ -14,14 +14,14 @@ layout: default
             <span class="p-author">{{ page.author | escape }}</span>
             {% endif %}
         </div>
-        <div class="post-date">
+        <div class="text-light">
             Date: 
             <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}">
                 {{ page.date | date: "%b %-d, %Y" }}
             </time>
         </div>
         <div class="post-bar">
-            <div class="post-tags">
+            <div class="post-tags text-light">
                 <div>Tags: </div>
                 <ul>
                     {% for tag in page.tags %}

@@ -1,0 +1,57 @@
+@use 'themes/light.scss';
+@use 'themes/dark.scss';
+
+$switcher-text-light: "💡On";
+$switcher-text-dark: "💡Off";
+
+$bg-color: light-dark(light.$bg-color, dark.$bg-color);
+$text-color: light-dark(light.$text-color, dark.$text-color);
+$light-text-color: light-dark(light.$light-text-color, dark.$light-text-color);
+$link-color: light-dark(light.$link-color, dark.$link-color);
+$code-bg-color: light-dark(light.$code-bg-color, dark.$code-bg-color);
+$code-border-color: light-dark(light.$code-border-color, dark.$code-border-color);
+$scroller-color: light-dark(light.$scroller-color, dark.$scroller-color);
+$scrollbar-color: light-dark(light.$scrollbar-color, dark.$scrollbar-color);
+
+:root {
+    color-scheme: light;
+}
+
+:root:has(#switcher:checked) {
+    color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+
+    :root:has(#switcher:checked) {
+        color-scheme: light;
+    }
+}
+
+#switcher {
+    display: none;
+
+    &~label::before {
+        content: $switcher-text-dark;
+        color: $link-color;
+        text-decoration: underline;
+    }
+
+    &:checked~label::before {
+        content: $switcher-text-light;
+    }
+
+    @media (prefers-color-scheme: dark) {
+
+        &~label::before {
+            content: $switcher-text-light;
+        }
+
+        &:checked~label::before {
+            content: $switcher-text-dark;
+        }
+    }
+}

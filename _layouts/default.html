@@ -43,28 +43,23 @@
 
 <body>
     <div class="container">
-        <div class="headbar">
-            <div class="sitename">
-                {{ site.title | escape }}
+        <header>
+            <div>
+                <h1>{{ site.title | escape }}</h1>
             </div>
             <nav>
-                <ul class="nav-links">
-                    <li><a href="/">About</a></li>
-                    <li><a href="/blog">Blog</a></li>
-                    <li><a href="/resume">Resume</a></li>
-                    <li>
-                        <div class="feed-button">
-                            <img class="rss-icon" src="/assets/images/rss.png" alt="RSS feed">
-                            <a href="/feed.xml">Feed</a>
-                        </div>
-                    </li>
+                <ul>
+                    <li><a href="/">👤 About</a></li>
+                    <li><a href="/blog">✍️ Blog</a></li>
+                    <li><a href="/resume">🎓 Resume</a></li>
+                    <li><a href="/feed.xml">📡 Feed</a></li>
                     <li>
                         <input type="checkbox" id="switcher">
                         <label for="switcher"></label>
                     </li>
                 </ul>
             </nav>
-        </div>
+        </header>
 
         <main>
             {{ content }}

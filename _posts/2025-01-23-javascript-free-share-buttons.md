@@ -1,7 +1,7 @@
 ---
 title: JavaScript-free Share Buttons
 description: I show how I implemented share buttons on this site with no JavaScript
-tags: meta
+tags: meta web
 ---
 
 Hello and welcome back to my blog! Before diving in the post's topic I want to say sorry for not posting last month: I had

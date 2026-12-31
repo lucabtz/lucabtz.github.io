@@ -1,7 +1,7 @@
 ---
 title: JavaScript-free Themes
 description: I show how I implemented the theme system on this site with no JS
-tags: meta
+tags: meta web
 ---
 
 Hello and welcome back to the blog! It has been a long time since last post, however let's go straight to today's topic.

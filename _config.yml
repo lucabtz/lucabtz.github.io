@@ -47,12 +47,20 @@ theme: null
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-archives
 
 sass:
   style: compressed
 
 kramdown:
   math_engine: katex
+
+jekyll-archives:
+  enabled:
+    - tags
+  layout: archive
+  permalinks:
+    tag: "/tag/:name/"
 
 include:
   - .well-known/

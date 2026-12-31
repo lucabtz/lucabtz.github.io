@@ -24,7 +24,7 @@ layout: default
             <div class="text-light">
                 Tags: 
                 {% for tag in page.tags %}
-                <a href="/tags#{{ tag | escape }}" class="p-category" rel="tag">{{ tag | escape }}</a>
+                <a href="/tag/{{ tag | escape }}" class="p-category" rel="tag">{{ tag | escape }}</a>
                 {% endfor %}
             </div>
             {% include post_share.html %}

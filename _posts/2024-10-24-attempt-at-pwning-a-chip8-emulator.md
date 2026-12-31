@@ -2,9 +2,6 @@
 title: (An Attempt at) Pwning a Chip8 Emulator
 description: I try to exploit multiple vulnerabilities in a student's Chip8 emulator project as if it was a CTF. I build an arbitrary call primitive exploiting SDL_mixer vtables.
 tags: binary-exploitation
-attachments:
-    - name: exploit.py 
-      filename: attempt-at-pwning-a-chip8-emulator/exploit.py
 ---
 
 Recently I was browsing the projects section on a Discord server
@@ -525,5 +522,6 @@ Also this was all done disabling PIE, with PIE enabled the explotation seems mor
 partial overwrite to overwrite the `sound` pointer, however this lives on the heap and we have no control of the heap, so even
 then the partial overwrite would be useless.
 
-Anyhow, attached to this post is the full hello world exploit code. Please if you are able to turn this into arbitrary code execution 
-let me know by sending a DM on [X](https://x.com/lucabtz_), thanks for reading!
+Anyhow, [here](https://gist.github.com/lucabtz/b53962d66a6afa7bebdec626cb84ddef) is the full hello world exploit code. 
+Please if you are able to turn this into arbitrary code execution let me know by sending a DM on [X](https://x.com/lucabtz_), thanks
+for reading!

@@ -216,22 +216,3 @@ pre.highlight {
         text-align: center;
     }
 }
-
-.attachments {
-    list-style-type: none;
-    margin-left: 0px;
-
-    li {
-        padding: 10px;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-
-        svg {
-            height: 50px;
-            width: auto;
-            fill: $text-color;
-            margin-right: 10px;
-        }
-    }
-}

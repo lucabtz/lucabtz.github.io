@@ -2,10 +2,6 @@
 title: Pwning the Chip8 Emulator with Blind Format Strings
 description: Continuation of the previous post. I use the built arbitrary call primitive using some blind format string exploitation techniques to achieve RCE.
 tags: binary-exploitation
-attachments:
-    - name: exploit.py
-      filename: pwning-the-chip8-emulator-with-blind-format-strings/exploit.py
-    
 ---
 
 This is a continuation of my previous post, if you have not read it you can find it [here](https://lucabtz.com/blog/attempt-at-pwning-a-chip8-emulator).
@@ -127,4 +123,5 @@ want to run as first argument.
 The exploit works fully reliably, however, unless the output of the program is piped into `/dev/null` it is extremely slow as
 a lot of characters need to actually be printed. This was just a learning project anyhow and I learned a lot about format string
 exploits along the way, I hope at the end of this journey you have learned something to, dear reader.
-Anyhow here is the exploit code which will generate a malicious ROM that spawns a calculator
+Anyhow [here](https://gist.github.com/lucabtz/37068de330ff2a16822f2a03e5d58f97) is the exploit code which will generate 
+a malicious ROM that spawns a calculator

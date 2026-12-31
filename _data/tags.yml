@@ -1,0 +1,19 @@
+ai:
+  description: >-
+    Anything about artificial intelligence, may include technical or non technical posts.
+
+binary-exploitation:
+  description: >-
+    Exploitation of memory corruption vulnerabilites and other vulnerabilites which require low-level knowledge.
+
+information-security:
+  description: >-
+    Anything about information security.
+
+meta:
+  description: >-
+    Posts about the blog itself.
+
+thoughts:
+  description: >-
+    Just my thoughts about anything I want to share my opinion about.

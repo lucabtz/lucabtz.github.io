@@ -1,0 +1,9 @@
+---
+layout: page
+---
+{% assign tag = site.data.tags[page.title] %}
+
+{% if tag.description %}
+<p>{{ tag.description }}</p>
+{% endif %}
+{% include post_list.html posts=page.posts %}

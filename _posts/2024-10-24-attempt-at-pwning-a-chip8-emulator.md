@@ -1,7 +1,7 @@
 ---
 title: (An Attempt at) Pwning a Chip8 Emulator
 description: I try to exploit multiple vulnerabilities in a student's Chip8 emulator project as if it was a CTF. I build an arbitrary call primitive exploiting SDL_mixer vtables.
-tags: binary-exploitation
+tags: information-security binary-exploitation
 ---
 
 Recently I was browsing the projects section on a Discord server
